@@ -3,7 +3,7 @@
 // window (DDR3 at 0x440000) and resolve each song line to an entry-table
 // index, building a playlist of up to 100 songs.
 //
-// Resolution rules (from Joe's MIDI.zip):
+// Resolution rules (from the MIDI.zip):
 //   * lines are relative to the .m3u's own directory (e.g. GM/TEST.M3U
 //     listing AKUMA68K\11_BELMO.MID means GM/AKUMA68K/11_BELMO.MID)
 //   * backslashes are normalised to slashes
